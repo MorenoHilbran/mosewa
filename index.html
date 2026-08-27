@@ -31,9 +31,12 @@
           <a href="#paket">Paket</a>
           <a href="#keunggulan">Keunggulan</a>
           <a href="#cara-sewa">Cara Sewa</a>
+          <a class="button button-small nav-cta" href="https://wa.me/6282241337346" target="_blank" rel="noreferrer">
+            Booking Sekarang
+          </a>
         </nav>
         <div class="header-right">
-          <a class="button button-small" href="https://wa.me/6282241337346" target="_blank" rel="noreferrer">
+          <a class="button button-small button-desktop-only" href="https://wa.me/6282241337346" target="_blank" rel="noreferrer">
             Booking Sekarang
           </a>
           <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
@@ -478,10 +481,13 @@
       </main>
 
       <footer class="site-footer">
-        <div>
+        <div class="footer-content">
           <p class="brand-name">sewa iphone jogja mosewa</p>
-          <p>Rental iPhone premium area Jogja • 🟢 Buka 24 Jam Non-Stop</p>
-          <p>Masjid Arroyyan, Jl. Kepuh GK III No.868, RT.43/RW.11, Klitren, Gondokusuman, Kota Yogyakarta 55222</p>
+          <div class="footer-badge-group">
+            <p>Rental iPhone premium area Jogja</p>
+            <span class="footer-status-badge">🟢 Buka 24 Jam Non-Stop</span>
+          </div>
+          <p class="footer-address">Masjid Arroyyan, Jl. Kepuh GK III No.868, RT.43/RW.11, Klitren, Gondokusuman, Kota Yogyakarta 55222</p>
         </div>
         <div class="footer-links">
           <a href="https://www.instagram.com/sewaiphonejogja_mosewa/" target="_blank" rel="noreferrer">Instagram</a>
@@ -499,11 +505,16 @@
   <script>
     const toggle = document.getElementById('nav-toggle');
     const nav = document.getElementById('site-nav');
+    const header = document.querySelector('.site-header');
+    let lastScroll = 0;
+
+    // Toggle mobile menu
     toggle.addEventListener('click', () => {
       const open = nav.classList.toggle('nav-open');
       toggle.setAttribute('aria-expanded', open);
       toggle.classList.toggle('is-open', open);
     });
+
     // Close nav on link click (mobile)
     nav.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
@@ -511,6 +522,28 @@
         toggle.setAttribute('aria-expanded', false);
         toggle.classList.remove('is-open');
       });
+    });
+
+    // Show/hide navbar on scroll
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('scroll-up');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('scroll-down')) {
+        // Scroll down
+        header.classList.remove('scroll-up');
+        header.classList.add('scroll-down');
+      } else if (currentScroll < lastScroll && header.classList.contains('scroll-down')) {
+        // Scroll up
+        header.classList.remove('scroll-down');
+        header.classList.add('scroll-up');
+      }
+      
+      lastScroll = currentScroll;
     });
   </script>
 </html>

@@ -87,9 +87,21 @@ img {
   gap: 20px;
   padding: 14px 18px;
   border-radius: 24px;
-  position: sticky;
+  position: fixed;
   top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1180px, calc(100% - 32px));
   z-index: 20;
+  transition: transform 300ms ease, opacity 300ms ease;
+}
+
+.site-header.scroll-down {
+  transform: translateX(-50%) translateY(-120%);
+}
+
+.site-header.scroll-up {
+  transform: translateX(-50%) translateY(0);
 }
 
 .brand {
@@ -130,6 +142,10 @@ img {
   color: var(--muted);
   font-weight: 600;
   align-items: center;
+}
+
+.site-nav .nav-cta {
+  display: none;
 }
 
 .header-right {
@@ -807,8 +823,39 @@ img {
   border-radius: 26px;
 }
 
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.12);
+  color: #059669;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.footer-address {
+  max-width: 600px;
+  line-height: 1.6;
+}
+
 .site-footer p {
-  margin: 4px 0 0;
+  margin: 0;
   color: var(--muted);
 }
 
@@ -1245,16 +1292,30 @@ img {
 @media (max-width: 720px) {
   .page-shell {
     width: min(100% - 20px, 1180px);
-    padding-top: 10px;
+    padding-top: 80px;
   }
 
   .site-header {
     padding: 14px 16px;
     flex-wrap: wrap;
+    width: calc(100% - 20px);
+    top: 10px;
+  }
+
+  .site-header.scroll-down {
+    transform: translateX(-50%) translateY(-120%);
+  }
+
+  .site-header.scroll-up {
+    transform: translateX(-50%) translateY(0);
   }
 
   .nav-toggle {
     display: flex;
+  }
+
+  .button-desktop-only {
+    display: none;
   }
 
   .site-nav {
@@ -1293,8 +1354,10 @@ img {
     background: rgba(74, 92, 255, 0.08);
   }
 
-  .site-header {
-    position: relative;
+  .site-nav .nav-cta {
+    margin-top: 8px;
+    width: 100%;
+    display: inline-flex;
   }
 
   .hero {
@@ -1335,6 +1398,13 @@ img {
   .gmaps-rating-card {
     position: static;
     margin-top: 14px;
+    max-width: 100%;
+  }
+
+  .hero-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
   }
 
   .trust-bar,
@@ -1369,5 +1439,19 @@ img {
     right: 12px;
     left: 12px;
     bottom: 12px;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-address {
+    font-size: 0.9rem;
   }
 }

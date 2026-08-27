@@ -4,7 +4,7 @@ const ARTICLE_DATA = [
     slug: "rental-iphone-jogja-untuk-wisata",
     date: "2026-04-06",
     category: "Wisata Jogja",
-    image: "iPhone-17-Pro-in-Hand-Feature-1.jpg",
+    image: "https://images.unsplash.com/photo-1530319067432-f2a729c03db5?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Rental iPhone Jogja untuk wisata dan konten liburan",
     excerpt:
       "Kalau kamu liburan ke Jogja dan ingin hasil foto atau video lebih rapi, rental iPhone bisa jadi solusi cepat tanpa harus membawa device tambahan dari rumah.",
@@ -19,7 +19,7 @@ const ARTICLE_DATA = [
     slug: "alasan-sewa-iphone-jogja",
     date: "2026-04-05",
     category: "Tips Sewa",
-    image: "iPhone-17-Pro-in-Hand-Feature-1.jpg",
+    image: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Sewa iPhone untuk kebutuhan singkat di Jogja",
     excerpt:
       "Sewa iPhone cocok untuk liburan, pembuatan konten, event, atau kebutuhan kerja jangka pendek tanpa harus keluar biaya besar di awal.",
@@ -34,7 +34,7 @@ const ARTICLE_DATA = [
     slug: "ide-konten-pakai-iphone-sewaan",
     date: "2026-04-04",
     category: "Ide Konten",
-    image: "spekulasi-harga-iphone-13-pro-mendatang-Aj7ayh4aAC.jpg",
+    image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Ide konten pakai iPhone rental",
     excerpt:
       "Mulai dari video produk, daily vlog, review tempat makan, sampai konten promosi UMKM bisa direkam lebih rapi dengan iPhone rental.",
@@ -49,7 +49,7 @@ const ARTICLE_DATA = [
     slug: "memilih-iphone-rental-untuk-konten",
     date: "2026-04-03",
     category: "Panduan",
-    image: "Molano_XR_White.webp",
+    image: "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Memilih iPhone rental yang tepat",
     excerpt:
       "Tidak semua kebutuhan butuh seri tertinggi. Pilih unit berdasarkan jenis konten, durasi pemakaian, dan target hasil akhirnya.",
@@ -64,7 +64,7 @@ const ARTICLE_DATA = [
     slug: "sewa-iphone-harian-jogja-untuk-event",
     date: "2026-04-02",
     category: "Event",
-    image: "SaveGram.App_600356924_122112785487126699_5795730980923950242_n.jpg",
+    image: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Sewa iPhone harian untuk event di Jogja",
     excerpt:
       "Untuk event yang butuh dokumentasi cepat dan fleksibel, iPhone rental bisa dipakai untuk live report, behind the scenes, atau update sosial media langsung dari lokasi.",
@@ -79,7 +79,7 @@ const ARTICLE_DATA = [
     slug: "umkm-jogja-pakai-iphone-rental",
     date: "2026-04-01",
     category: "UMKM",
-    image: "SaveGram.App_599938290_122111631771126699_8256556853870215737_n.jpg",
+    image: "https://images.unsplash.com/photo-1556742049-0a67daf40953?auto=format&fit=crop&w=800&q=80",
     imageAlt: "UMKM menggunakan iPhone rental untuk konten promosi",
     excerpt:
       "UMKM tidak selalu harus beli perangkat mahal di awal. Rental iPhone bisa membantu produksi konten promosi yang lebih rapi dengan biaya yang tetap terkontrol.",
@@ -94,7 +94,7 @@ const ARTICLE_DATA = [
     slug: "tips-video-reels-tiktok-pakai-iphone",
     date: "2026-03-31",
     category: "Tips Konten",
-    image: "SaveGram.App_599663648_122111630673126699_8927695980468458523_n.jpg",
+    image: "https://images.unsplash.com/photo-1616469829941-c7200edec809?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Tips bikin video Reels dan TikTok pakai iPhone rental",
     excerpt:
       "Konten vertikal akan terasa lebih enak ditonton kalau gerak kamera stabil, pencahayaan bagus, dan framing rapi. iPhone rental bisa bantu capai hasil itu lebih cepat.",
@@ -109,7 +109,7 @@ const ARTICLE_DATA = [
     slug: "sewa-iphone-mingguan-jogja",
     date: "2026-03-30",
     category: "Paket Sewa",
-    image: "SaveGram.App_601357125_122111630901126699_8984635448150454869_n.jpg",
+    image: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Sewa iPhone mingguan untuk project konten intensif",
     excerpt:
       "Kalau kebutuhanmu lebih dari satu atau dua hari, paket mingguan biasanya memberi value yang lebih baik daripada sewa harian berulang.",
@@ -124,7 +124,7 @@ const ARTICLE_DATA = [
     slug: "foto-produk-dengan-iphone-rental",
     date: "2026-03-29",
     category: "Foto Produk",
-    image: "SaveGram.App_600342758_122112783375126699_4470053854564361124_n.jpg",
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Foto produk dengan iPhone rental",
     excerpt:
       "Foto produk yang terang, tajam, dan rapi bisa dibuat dengan iPhone selama pencahayaan dan komposisinya diperhatikan sejak awal.",
@@ -139,7 +139,7 @@ const ARTICLE_DATA = [
     slug: "rental-iphone-jogja-untuk-live-selling",
     date: "2026-03-28",
     category: "Live Selling",
-    image: "SaveGram.App_599927611_122111631177126699_2698831060500296050_n.jpg",
+    image: "https://images.unsplash.com/photo-1588702547919-26089e690ecd?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Rental iPhone untuk live selling di Jogja",
     excerpt:
       "Live selling butuh device yang stabil, nyaman dipegang lama, dan hasil kameranya meyakinkan. Rental iPhone bisa menjawab kebutuhan itu tanpa beli unit baru.",
@@ -154,7 +154,7 @@ const ARTICLE_DATA = [
     slug: "tempat-sewa-iphone-di-jogja-tengah-kota",
     date: "2026-03-27",
     category: "Lokasi",
-    image: "SaveGram.App_598464148_122112786057126699_4431887296398328072_n.jpg",
+    image: "https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Tempat sewa iPhone di Jogja area tengah kota",
     excerpt:
       "Lokasi rental yang strategis membantu proses pickup lebih cepat, terutama untuk traveler, tim event, dan pelanggan yang butuh device mendadak.",
@@ -169,7 +169,7 @@ const ARTICLE_DATA = [
     slug: "panduan-memilih-paket-rental-iphone",
     date: "2026-03-26",
     category: "Panduan",
-    image: "SaveGram.App_601951748_122112785883126699_1125826822586540973_n.jpg",
+    image: "https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&w=800&q=80",
     imageAlt: "Panduan memilih paket rental iPhone",
     excerpt:
       "Paket harian, mingguan, dan bulanan punya fungsi yang berbeda. Memilih durasi yang tepat akan membantu kamu tetap hemat tanpa mengurangi kebutuhan kerja.",
